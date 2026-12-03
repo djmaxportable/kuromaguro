@@ -1,7 +1,7 @@
 # kuromaguro
 Kuromaguro is a tool for modifying and viewing DJMAX Trilogy .pak files.
 
-# Features
+## Features
 - Simple UI
 - Packing and unpacking .pak archives from DJMAX Trilogy
 - Replacing, deleting, and adding files from inside paks
